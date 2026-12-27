@@ -1,0 +1,41 @@
+{
+  "item": {
+    "id": "979808743200",
+    "restype": "watchface",
+    "name": "「相变临界」",
+    "description": "明日方舟 主题曲「相变临界」KV 主视觉图 风格表盘\n\n保留了动态效果，且可以【无缝循环】\n\n*本表盘为饭制（Fanmade），非明日方舟 / 鹰角网络官方出品。本表盘使用了明日方舟 / 鹰角网络的官方素材。",
+    "preview": [
+      "media/cover.png",
+      "media/market-preview.png",
+      "media/prev3.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "hrsthrt74",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "交流群",
+      "url": "https://qm.qq.com/q/8tuzLFgozC",
+      "icon": "chat-circle"
+    }
+  ],
+  "downloads": {
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/「相变临界」 for 10P v1.1 by hrsthrt74.bin",
+      "versionCode": 65536
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/「相变临界」 for 10P v1.1 by hrsthrt74.bin",
+      "versionCode": 65536
+    }
+  },
+  "ext": {}
+}
